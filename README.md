@@ -48,14 +48,33 @@ Investigating requested URLs recorded in available event data.
 
 ## SOC Monitoring Dashboard
 
-The project includes dashboard visualisations covering:
+## SOC Monitoring Dashboard
 
-- Authentication timeline
-- Event distribution
-- Failed login attempts
-- Targeted accounts
-- PowerShell investigation
-- SOC monitoring overview
+The following screenshots demonstrate the Splunk SIEM investigation and monitoring activities carried out during this project.
+
+### 1. SOC Monitoring Dashboard
+
+![SOC Monitoring Dashboard](screenshots/soc-monitoring-dashboard.png)
+
+### 2. Failed Login Investigation
+
+![Failed Login Investigation](screenshots/failed-logins.png)
+
+### 3. Targeted Account Investigation
+
+![Targeted Accounts](screenshots/targeted-accounts.png)
+
+### 4. Authentication Timeline
+
+![Authentication Timeline](screenshots/authentication-timeline.png)
+
+### 5. Event Distribution
+
+![Event Distribution](screenshots/event-distribution.png)
+
+### 6. PowerShell Investigation
+
+![PowerShell Investigation](screenshots/powershell-investigation.png)
 
 ## Skills Demonstrated
 
